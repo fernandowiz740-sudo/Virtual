@@ -1,0 +1,6 @@
+{
+  "name": "Cartão Virtual & Finanças",
+  "description": "Plataforma profissional de cartões virtuais internacionais em USD com recargas instantâneas M-Pesa via Paymoz, suporte global a compras online e design estilo RedotPay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
